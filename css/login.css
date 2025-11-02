@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+    background-color: rgb(255, 248, 238);
+}
+
+.container {
+    width: 80% ;
+    margin: 0 auto;
+    text-align: center;
+    padding: 100px 0;
+    height: 100%;
+}
+
+
+.form{
+    width: 36%;
+    margin:  3% 32%;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    box-shadow: 0px 5px 10px gray;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    border-radius: 20px;
+    text-align: left;
+}
+
+.form h2 , .form p{
+    text-align: center;
+}
+
+.form h2 {
+    font-size: 30px;
+    margin-bottom: 0;
+    margin-top: 60px;
+}
+
+.form p{
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+#par{
+    margin-bottom: 40px;
+}
+
+.form form {
+    width: 100%;
+
+}
+
+
+.in{
+    width: 100%;
+    padding: 0 10%;
+}
+
+form input , form button{
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 8px 0 30px 0;
+    outline: 0;
+    border: 0;
+    box-shadow: 0px 5px 10px gray
+}
+
+
+form button{
+    background-color: rgb(16, 102, 102);
+    font-size: 15px;
+    box-shadow: 0px 5px 10px gray;
+    border-radius: 10px;
+    width: 70%;
+    margin: 8px 0 15px 15%;
+}
+
+form span {
+    color: rgb(16, 102, 102);
+}
+
+form button a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+form p a {
+    text-decoration: none;
+    color: rgb(16, 102, 102);
+    font-weight: bold;
+}
+
+form button{
+    transition: all .3s ease ;
+}
+
+form button:hover{
+    transform: translateY(-4px);
+    box-shadow: 4px 8px 20px rgba(0,0,0,0.2);
+}
