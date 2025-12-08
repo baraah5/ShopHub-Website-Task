@@ -113,16 +113,6 @@ header .sidemenu ul li .active{
         left: 10px;
     }
 
-    /* .sidemenu ul a {
-        display: block;
-        text-decoration: none;
-        padding: 10px 0;
-        color: #000;
-    }
-
-    .sidemenu ul li:not(:last-child) a{
-        border-bottom: 1px solid #ffffff;   
-    } */
 
     .back-top {
         width: 50px;
@@ -153,12 +143,6 @@ header .sidemenu ul li .active{
     }
 
 @keyframes swing {
-    /* from {
-        transform: translateY(-5px);
-    }
-    to {
-        transform: translateY(5px);
-    } */
 
     0%{
         transform: translateY(-5px);
@@ -397,7 +381,8 @@ section{
     width: 35%;
     margin:  0 32%;
     background-color: rgba(232, 217, 194, 0.608);
-    box-shadow: 0px 5px 10px gray;
+    box-shadow: 0px 5px 10px rgb(10, 66, 66);
+    /* box-shadow: 0px 5px 10px gray; */
 }
 
 
@@ -411,7 +396,7 @@ section{
 
 form h2{
     text-align: center;
-    margin:  30px 0 0 29%;
+    margin: 30px auto;
 }
 
 .in{
@@ -427,7 +412,7 @@ form input , form textarea , form button{
     margin: 8px 0 15px 0;
     outline: 0;
     border: 0;
-    box-shadow: 0px 5px 10px gray
+    box-shadow: 0px 5px 10px rgb(211, 211, 211);
 }
 
 form span {
@@ -533,12 +518,8 @@ footer .container {
 
 @media (max-width: 850px) {
 
-    /* .container{
-        width: 80%;
-    } */
-
     .container{
-        width: 75%;
+        width: 80%;
     }
 
     .sec2 .items .item{
@@ -547,7 +528,7 @@ footer .container {
     }
 
     .sec3 .products .product{
-        width: 98%;
+        width: 100%;
         margin-bottom: 20px;
     }
 
@@ -559,6 +540,17 @@ footer .container {
     .sec4 .form{
         width: 100%;
         margin:  0;
+    }
+
+    form h2{
+        text-align: center;
+        margin:  30px auto;
+    /* margin:  30px 0 0 29%; */
+    }
+
+
+    .sec4 h2{
+        font-size: 30px;
     }
 
     .sidemenu {
@@ -579,28 +571,6 @@ footer .container {
         padding: 0;
 
     }
-
-    .sidemenu .close{
-        
-        visibility: visible;
-    }
-
-    /* .sidemenu.open {
-        right: 0;
-    }
-
-    .sidemenu .close{ 
-        width: 30px;
-        height: 30px;
-        background-color: #7d2b2b;
-        color: #fff;
-        border: 0;
-        border-radius: 50%;
-        cursor: pointer;
-        position: absolute;
-        top: 10px;
-        left: 10px;
-    } */
 
     
 

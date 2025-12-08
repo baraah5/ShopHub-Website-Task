@@ -131,12 +131,6 @@ section{
     }
 
 @keyframes swing {
-    /* from {
-        transform: translateY(-5px);
-    }
-    to {
-        transform: translateY(5px);
-    } */
 
     0%{
         transform: translateY(-5px);
@@ -166,7 +160,7 @@ section{
 @media (max-width: 850px){
 
     .sec3 .products .product{
-        width: 98%;
+        width: 100%;
         margin-bottom: 20px;
     }
 
