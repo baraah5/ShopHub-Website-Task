@@ -68,8 +68,13 @@ form input , form button{
     border-radius: 5px;
     margin: 8px 0 30px 0;
     outline: 0;
-    border: 0;
+    border: 1px solid #fff;
     box-shadow: 0px 5px 10px rgb(211, 211, 211);
+}
+
+form button{
+    border: 0;
+    color: rgb(255, 255, 255);
 }
 
 
@@ -80,16 +85,14 @@ form button{
     border-radius: 10px;
     width: 70%;
     margin: 8px 0 15px 15%;
+    cursor: pointer;
 }
 
-form span {
+form span a{
     color: rgb(16, 102, 102);
+    text-decoration: none;
 }
 
-form button a{
-    text-decoration: none;
-    color: rgb(255, 255, 255);
-}
 
 form p a {
     text-decoration: none;
@@ -117,8 +120,8 @@ form button:hover{
 
 
     .form{
-        width: 90%;
-        margin:  0 5%;
+        width: 100%;
+        margin:  0;
     }
 
 }

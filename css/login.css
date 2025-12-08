@@ -21,7 +21,7 @@ body {
 
 .form{
     width: 36%;
-    margin:  2.5% 32%;
+    margin:  2.% 32%;
     background-color: rgb(255, 255, 255);
     color: rgb(0, 0, 0);
      box-shadow: 0px 5px 10px rgb(10, 66, 66);
@@ -69,7 +69,7 @@ form input , form button{
     border-radius: 5px;
     margin: 8px 0 30px 0;
     outline: 0;
-    border: 0;
+    border: 1px solid #fff;
     box-shadow: 0px 5px 10px rgb(211, 211, 211);
 }
 
@@ -81,16 +81,16 @@ form button{
     border-radius: 10px;
     width: 70%;
     margin: 8px 0 15px 15%;
-}
-
-form span {
-    color: rgb(16, 102, 102);
-}
-
-form button a{
-    text-decoration: none;
+    border: 0;
     color: rgb(255, 255, 255);
+    cursor: pointer;
 }
+
+form span a{
+    color: rgb(16, 102, 102);
+    text-decoration: none;
+}
+
 
 form p a {
     text-decoration: none;
@@ -118,9 +118,10 @@ form button:hover{
 @media (max-width: 850px){
 
 
+
     .form{
-        width: 90%;
-        margin:  0 5%;
+        width: 100%;
+        margin:  0;
     }
 
 }
