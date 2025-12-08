@@ -8,7 +8,7 @@ form.onsubmit = (e) => {
             e.preventDefault();
             el.style.borderColor = 'red'
         }else{
-            el.style.borderColor = '#fff'
+            el.style.borderColor = '#dbdbdb'
         }
     })
 }
@@ -17,7 +17,7 @@ form.onsubmit = (e) => {
 req_inputs.forEach(el => {
     el.onkeyup = () => {
         if(el.value.length > 0) {
-            el.style.borderColor = '#fff'
+            el.style.borderColor = '#dbdbdb'
         }else{
             el.style.borderColor = 'red'
         }
