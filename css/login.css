@@ -106,3 +106,21 @@ form button:hover{
     transform: translateY(-4px);
     box-shadow: 4px 8px 20px rgba(0,0,0,0.2);
 }
+
+
+@media (max-width: 1200px){
+    .form{
+        width: 50%;
+        margin:  0 25%;
+    }
+}
+
+@media (max-width: 850px){
+
+
+    .form{
+        width: 90%;
+        margin:  0 5%;
+    }
+
+}
